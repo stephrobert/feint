@@ -59,7 +59,7 @@ jobs:
       id-token: write
     steps:
       - name: Harden the runner
-        uses: step-security/harden-runner@46b06cea07f9e64621fdf066ba77ac6915163d43 # v2.22.3
+        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
         with:
           # Blocked to the hosts this job was measured reaching on 2026-11-16:
           # every `domain resolved` line harden-runner logged in its last three
