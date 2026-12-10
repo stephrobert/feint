@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-09T04:25:10Z",
+  "generated_at": "2026-12-10T04:25:37Z",
   "project": "feint",
-  "total_binary_downloads": 5366,
+  "total_binary_downloads": 5375,
   "latest_release": "v0.16.0",
   "platforms": {
     "darwin-amd64": 66,
     "darwin-arm64": 94,
-    "linux-amd64": 5126,
-    "linux-arm64": 80
+    "linux-amd64": 5134,
+    "linux-arm64": 81
   },
   "versions": {
     "v0.1.0": 20,
@@ -18,7 +18,7 @@
     "v0.13.0": 2885,
     "v0.14.0": 32,
     "v0.15.0": 14,
-    "v0.16.0": 435,
+    "v0.16.0": 444,
     "v0.2.0": 14,
     "v0.3.0": 14,
     "v0.3.1": 18,
@@ -36,9 +36,9 @@
     "v0.9.0": 78
   },
   "recent": {
-    "downloads_1d": 17,
-    "downloads_30d": 829,
-    "downloads_7d": 125
+    "downloads_1d": 9,
+    "downloads_30d": 816,
+    "downloads_7d": 124
   },
   "adoption": {
     "v0.10.0": {
@@ -89,7 +89,7 @@
   "active_old_releases": [
     {
       "version": "v0.12.1",
-      "downloads_in_window": 8,
+      "downloads_in_window": 5,
       "window_days": 7
     },
     {
@@ -103,13 +103,13 @@
       "window_days": 7
     },
     {
-      "version": "v0.13.0",
+      "version": "v0.3.1",
       "downloads_in_window": 3,
       "window_days": 7
     },
     {
-      "version": "v0.3.1",
-      "downloads_in_window": 3,
+      "version": "v0.13.0",
+      "downloads_in_window": 2,
       "window_days": 7
     }
   ]
