@@ -59,7 +59,7 @@ jobs:
       security-events: write   # upload the SARIF to Security > Code Scanning
     steps:
       - name: Harden the runner
-        uses: step-security/harden-runner@46b06cea07f9e64621fdf066ba77ac6915163d43 # v2.22.3
+        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
         with:
           # Blocked to the hosts this job was measured reaching on 2026-11-16:
           # every `domain resolved` line harden-runner logged in its last three
@@ -115,7 +115,7 @@ jobs:
       # something, and that is the run where the step above failed.
       - name: Upload the SARIF to Code Scanning
         if: always()
-        uses: github/codeql-action/upload-sarif@33d7b85da1a04171e211befe2c739303b9a4c066 # v4.39.3
+        uses: github/codeql-action/upload-sarif@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
         with:
           sarif_file: results.sarif
           category: osv-scanner
