@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-25T04:20:48Z",
+  "generated_at": "2026-12-26T04:19:18Z",
   "project": "feint",
-  "total_binary_downloads": 5520,
+  "total_binary_downloads": 5560,
   "latest_release": "v0.16.0",
   "platforms": {
     "darwin-amd64": 68,
     "darwin-arm64": 98,
-    "linux-amd64": 5272,
+    "linux-amd64": 5312,
     "linux-arm64": 82
   },
   "versions": {
@@ -18,7 +18,7 @@
     "v0.13.0": 2889,
     "v0.14.0": 32,
     "v0.15.0": 14,
-    "v0.16.0": 572,
+    "v0.16.0": 612,
     "v0.2.0": 14,
     "v0.3.0": 14,
     "v0.3.1": 19,
@@ -36,9 +36,9 @@
     "v0.9.0": 82
   },
   "recent": {
-    "downloads_1d": 4,
-    "downloads_30d": 368,
-    "downloads_7d": 91
+    "downloads_1d": 40,
+    "downloads_30d": 375,
+    "downloads_7d": 111
   },
   "adoption": {
     "v0.10.0": {
